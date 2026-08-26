@@ -1,5 +1,10 @@
 # 💫 About Me:
-Hi, I'm Lavanya 👋<br><br>Full Stack Developer with hands-on experience in Python, React, and backend development.<br><br>I build scalable applications, REST APIs, and AI-powered features. My work includes projects like an AI Resume Analyzer (MERN) and Python-based automation and chatbot systems.<br><br>Skilled in Git, Docker, databases, and API integration, I focus on writing clean and maintainable code.<br><br>Currently seeking opportunities as a Python/Backend Developer Intern.
+Hi, I'm Lavanya 👋<br><br>
+Full Stack Developer with hands-on experience across React, React Native, Node.js, and Python.<br><br>
+Currently working as a Full Stack Developer Intern, where I built and published a 40+ screen React Native app on the Google Play Store, with a Node.js/Express backend, secure KYC onboarding, and production database migrations on a live server.<br><br>
+I build scalable REST APIs, mobile and web applications, and AI-powered features — including an AI Resume Analyzer platform (MERN) with resume analysis and interview prep tools.<br><br>
+Skilled in Git, PostgreSQL, MongoDB, MySQL, Prisma ORM, Docker basics, and API integration — I focus on writing clean, production-ready code and debugging real issues, not just tutorials.<br><br>
+Currently seeking opportunities as a **Junior Full Stack Developer**.
 
 
 ## 🌐 Socials:
